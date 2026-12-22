@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+feta_2.4/
+feta_2.4.zip
+.DS_store
+
+
+
